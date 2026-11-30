@@ -1,7 +1,7 @@
 {
  "site": "The Signature Cookbook",
  "url": "https://justinahiggins614-cmyk.github.io/signature-cookbook/",
- "recipes": 294300,
+ "recipes": 294900,
  "goal": 1000000,
  "chapters": [
   "Appetizers",
@@ -15,15 +15,15 @@
   "Snacks"
  ],
  "per_chapter": {
-  "Appetizers": 33053,
-  "Soups & Salads": 32945,
-  "Mains": 32819,
-  "Sides": 33040,
-  "Breads": 32972,
-  "Desserts": 33142,
-  "Drinks": 30045,
-  "Breakfast": 32967,
-  "Snacks": 33317
+  "Appetizers": 33108,
+  "Soups & Salads": 33014,
+  "Mains": 32886,
+  "Sides": 33105,
+  "Breads": 33038,
+  "Desserts": 33221,
+  "Drinks": 30111,
+  "Breakfast": 33031,
+  "Snacks": 33386
  },
  "updated": "2026-10-05",
  "free": true
