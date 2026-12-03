@@ -1,15 +1,15 @@
 {
- "total": 313500,
+ "total": 314100,
  "per_chapter": {
-  "Appetizers": 35200,
-  "Soups & Salads": 35058,
-  "Mains": 34961,
-  "Sides": 35214,
-  "Breads": 35102,
-  "Desserts": 35337,
-  "Drinks": 31995,
-  "Breakfast": 35134,
-  "Snacks": 35499
+  "Appetizers": 35260,
+  "Soups & Salads": 35118,
+  "Mains": 35022,
+  "Sides": 35294,
+  "Breads": 35178,
+  "Desserts": 35412,
+  "Drinks": 32061,
+  "Breakfast": 35196,
+  "Snacks": 35559
  },
  "goal": 1000000,
  "updated": "2026-10-05"
